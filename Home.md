@@ -1,0 +1,1 @@
+Weź mnie szczym
